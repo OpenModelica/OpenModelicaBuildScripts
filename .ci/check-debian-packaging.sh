@@ -23,7 +23,7 @@ set -eu
 # Keep in sync with the compat level declared in the control files.
 EXPECTED_COMPAT=13
 
-TREES="debian OMPlot/debian OMOptim/debian OpenModelica-doc/debian"
+TREES="debian OMPlot/debian OpenModelica-doc/debian"
 
 # debhelper config files named debian/<binary package>.<suffix>.  A typo in the
 # package part makes debhelper ignore the file without a word, and the package
