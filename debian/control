@@ -70,7 +70,6 @@ Depends: omc (<< 20000),
  drcontrol (<< 20000),
  omedit (<< 20000),
  omsimulator,
-# omoptim,
  ${misc:Depends}
 Description: A complete Modelica environment
  The goal of the project is to create a complete Modelica modeling, compilation
@@ -85,9 +84,8 @@ Description: A complete Modelica environment
  3. Package omshell-terminal the OpenModelica Shell-terminal (OMShell-terminal)
  4. Package omnotebook the OpenModelica Notebook, with DrModelica and DrControl
  5. Package omedit, a Modelica connection editor for OpenModelica
- 6. Package omoptim, a tool for optimization of Modelica models (temporarily removed while the build system is being updated)
- 7. Package omplot, the plot tools for OpenModelica
- 8. Package omsimulator, an FMI/SSP simulation tool
+ 6. Package omplot, the plot tools for OpenModelica
+ 7. Package omsimulator, an FMI/SSP simulation tool
 
 Package: omc
 Section: math

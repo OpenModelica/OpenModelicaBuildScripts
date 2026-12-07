@@ -16,7 +16,6 @@ Windows build scripts are at
 | ------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
 | [`debian/`](./debian)                                   | Debian/Ubuntu packaging for the `openmodelica` source package — the one the nightly builds use |
 | [`OMPlot/debian/`](./OMPlot/debian)                     | Older standalone source package, not built by the current pipeline                             |
-| [`OMOptim/debian/`](./OMOptim/debian)                   | Older standalone source package, not built by the current pipeline                             |
 | [`OpenModelica-doc/debian/`](./OpenModelica-doc/debian) | Older standalone source package, not built by the current pipeline                             |
 | [`rpm/`](./rpm)                                         | Spec template and patches for the Fedora/EL packages                                           |
 | [`macports/`](./macports)                               | Portfile templates for macOS                                                                   |
